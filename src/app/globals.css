@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Al Markaz Madinah design system
+  Purple leads (#35113F / #51205A), cream & beige grounds, champagne gold accents.
+*/
+:root {
+  --royal: #35113f;
+  --plum: #51205a;
+  --beige: #e9dccb;
+  --cream: #f8f3ec;
+  --gold: #c5a66c;
+  --ink: #30262f;
+  --nav-h: 84px;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-h) + 16px); -webkit-text-size-adjust: 100%; }
+  body { @apply bg-cream text-ink font-sans antialiased; overflow-x: clip; }
+  ::selection { background: var(--gold); color: var(--royal); }
+  h1, h2, h3, h4 { @apply font-display; text-wrap: balance; }
+  .font-display, h1, h2, h3, h4 { font-variant-numeric: lining-nums proportional-nums; }
+  p { text-wrap: pretty; }
+  :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 2px; }
+  [dir='rtl'] body { line-height: 1.8; }
+  [dir='rtl'] h1, [dir='rtl'] h2, [dir='rtl'] h3 { line-height: 1.35; letter-spacing: 0 !important; }
+  img { max-width: 100%; }
+}
+
+@layer components {
+  .container-site { @apply mx-auto w-full max-w-site px-5 sm:px-8 lg:px-12; }
+  .eyebrow { @apply inline-flex items-center gap-3 text-[13px] font-semibold text-gold-dark; }
+  .eyebrow::before { content: ''; @apply h-px w-8 bg-gold; }
+  .on-dark .eyebrow { @apply text-gold-light; }
+  .h-display { @apply font-display font-medium leading-[1.04] tracking-[-0.01em]; font-size: clamp(2.6rem, 6.2vw, 5.6rem); }
+  .h-section { @apply font-display font-medium leading-[1.08]; font-size: clamp(2.1rem, 4vw, 3.5rem); }
+  .h-card { @apply font-display text-2xl font-medium leading-tight sm:text-[1.7rem]; }
+  [dir='rtl'] .h-display { font-size: clamp(2.2rem, 5.2vw, 4.6rem); font-weight: 700; }
+  [dir='rtl'] .h-section { font-size: clamp(1.8rem, 3.4vw, 3rem); font-weight: 700; }
+  [dir='rtl'] .h-card { font-weight: 700; font-size: 1.4rem; }
+  .lead { @apply text-lg leading-relaxed text-ink/75 sm:text-xl; }
+  .on-dark .lead { @apply text-cream/80; }
+
+  .btn { @apply relative inline-flex min-h-[48px] items-center justify-center gap-2.5 overflow-hidden rounded-full px-7 text-[15px] font-semibold transition-all duration-500 ease-lux; }
+  .btn-gold { @apply bg-gold text-royal hover:bg-gold-light hover:shadow-[0_10px_30px_-10px_rgba(197,166,108,.7)]; }
+  .btn-royal { @apply bg-royal text-cream hover:bg-plum hover:shadow-[0_10px_30px_-12px_rgba(53,17,63,.7)]; }
+  .btn-ghost-light { @apply border border-cream/40 text-cream hover:border-gold hover:bg-cream/10; }
+  .btn-ghost { @apply border border-royal/25 text-royal hover:border-royal hover:bg-royal hover:text-cream; }
+  .btn-wa { @apply bg-[#1f9d57] text-white hover:bg-[#178548]; }
+  .btn .arrow { @apply transition-transform duration-500 ease-lux rtl:-scale-x-100; }
+  .btn:hover .arrow { transform: translateX(4px); }
+  [dir='rtl'] .btn:hover .arrow { transform: translateX(-4px) scaleX(-1); }
+
+  .link-underline { background: linear-gradient(currentColor, currentColor) no-repeat 0 100% / 0 1px; transition: background-size .5s cubic-bezier(.22,1,.36,1); }
+  [dir='rtl'] .link-underline { background-position: 100% 100%; }
+  .link-underline:hover, .link-underline[aria-current='page'] { background-size: 100% 1px; }
+
+  .img-zoom img { transition: transform 1.2s cubic-bezier(.22,1,.36,1); }
+  .img-zoom:hover img, .group:hover .img-zoom img { transform: scale(1.06); }
+
+  .gold-rule { @apply h-px w-full bg-gradient-to-r from-transparent via-gold/60 to-transparent; }
+  .grain::after { content: ''; position: absolute; inset: 0; pointer-events: none; opacity: .06; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+
+  .field { @apply min-h-[52px] w-full rounded-xl border border-royal/15 bg-white/70 px-4 text-base text-ink placeholder:text-ink/40 transition focus:border-gold focus:bg-white focus:outline-none focus:ring-4 focus:ring-gold/15; }
+  .field[aria-invalid='true'] { @apply border-red-700/60 ring-4 ring-red-700/10; }
+
+  details > summary { list-style: none; cursor: pointer; }
+  details > summary::-webkit-details-marker { display: none; }
+  details[open] .faq-icon { transform: rotate(45deg); }
+  details .faq-body { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .5s cubic-bezier(.22,1,.36,1); }
+  details[open] .faq-body { grid-template-rows: 1fr; }
+
+  .no-scrollbar { scrollbar-width: none; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}

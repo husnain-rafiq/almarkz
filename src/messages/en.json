@@ -1,0 +1,351 @@
+{
+  "meta": {
+    "siteTitle": "Al Markaz Madinah — Gypsum & Decorative Ceiling Specialists in Riyadh",
+    "siteDescription": "Gypsum and decorative ceilings, wood and stretch ceilings, ceiling lighting, and suspended acoustic ceilings for homes and businesses in Riyadh, Saudi Arabia.",
+    "aboutTitle": "About Al Markaz Madinah — Ceiling Specialists, Riyadh",
+    "aboutDescription": "Learn how Al Markaz Madinah designs and builds ceilings for residential and commercial clients in Riyadh.",
+    "servicesTitle": "Ceiling Services in Riyadh",
+    "servicesDescription": "Gypsum and decorative ceilings, wood, stretch and specialty ceilings, ceiling lighting, and suspended acoustic ceilings in Riyadh.",
+    "projectsTitle": "Project Portfolio — Gypsum, Decorative & Lit Ceilings",
+    "projectsDescription": "Browse examples of gypsum, decorative, timber, acoustic and lit ceilings by category.",
+    "contactTitle": "Contact Al Markaz Madinah — Request a Quote in Riyadh",
+    "contactDescription": "Call or WhatsApp 0593387514, or send your project details for a quotation in Riyadh."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "projects": "Projects",
+    "contact": "Contact Us",
+    "quote": "Get a Quote",
+    "allServices": "All services",
+    "allServicesText": "Four ceiling disciplines, one specialist team.",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "language": "Language",
+    "switchTo": "العربية",
+    "breadcrumbHome": "Home"
+  },
+  "cta": {
+    "explore": "Explore Our Services",
+    "whatsapp": "Contact Us on WhatsApp",
+    "whatsappShort": "WhatsApp Us",
+    "call": "Call Now",
+    "quote": "Request a Quote",
+    "viewAll": "View all",
+    "learnMore": "Learn more",
+    "viewProject": "View project",
+    "viewPortfolio": "View full portfolio",
+    "watch": "Watch our story",
+    "discuss": "Discuss your {service} project"
+  },
+  "whatsapp": {
+    "general": "Hello Al Markaz Madinah, I would like to know more about your services and pricing.",
+    "service": "Hello Al Markaz Madinah, I am interested in your {service} services. I would like to know more about your services and pricing.",
+    "floating": "Chat on WhatsApp"
+  },
+  "sample": {
+    "badge": "Sample",
+    "note": "Demonstration projects using licensed stock photography. Real Al Markaz Madinah projects will replace these.",
+    "illustrative": "Illustrative comparison — to be replaced with real before & after photos."
+  },
+  "home": {
+    "heroEyebrow": "Riyadh · Ceiling Specialists",
+    "heroTitle1": "Look Up.",
+    "heroTitle2": "Ceilings, Elevated.",
+    "heroText": "Gypsum, decorative, timber, acoustic and lit ceilings — designed and built with precision for homes and businesses across Riyadh.",
+    "scroll": "Scroll",
+    "introTitle": "We specialise in the surface that defines every room.",
+    "introText": "The ceiling is the largest surface in any room, and it decides how light falls on everything beneath it. Al Markaz Madinah focuses on ceilings alone — from layered gypsum and geometric majlis designs to timber, stretch and acoustic office ceilings — with one team, one plan and one point of contact.",
+    "stat1": "ceiling disciplines",
+    "stat2": "specialised ceiling services",
+    "stat3": "point of contact",
+    "stat4": "languages served",
+    "servicesEyebrow": "What we do",
+    "servicesTitle": "Ceiling specialists, nothing else.",
+    "servicesText": "Four dedicated ceiling disciplines. Explore each in detail, or tell us about your space and we will recommend the right approach.",
+    "whyEyebrow": "Why Al Markaz Madinah",
+    "whyTitle": "Built on detail, finished with care.",
+    "why": [
+      {
+        "title": "Ceiling specialists",
+        "text": "Gypsum, decorative, timber, stretch, acoustic and lit ceilings are our core work, not a side trade."
+      },
+      {
+        "title": "Light planned with the ceiling",
+        "text": "Cove lines, spots and chandeliers are designed into the ceiling from the first drawing."
+      },
+      {
+        "title": "Regional design, modern precision",
+        "text": "Majlis, Najdi and Islamic-inspired patterns built to clean, contemporary tolerances."
+      },
+      {
+        "title": "Quality-focused workmanship",
+        "text": "Proper framing, jointing and preparation, because a finish is only as good as what is underneath."
+      },
+      {
+        "title": "Every ceiling type",
+        "text": "Gypsum, coffered, timber, stretch, metal and acoustic systems — so we recommend what suits the room, not what we happen to sell."
+      },
+      {
+        "title": "Residential & commercial",
+        "text": "Apartments, villas and majlis, as well as offices, shops, restaurants and hotels."
+      },
+      {
+        "title": "Customer-focused",
+        "text": "Drawings and samples before work starts, clear quotations and easy contact by phone or WhatsApp."
+      }
+    ],
+    "projectsEyebrow": "Selected work",
+    "projectsTitle": "Spaces we love to create.",
+    "processEyebrow": "How we work",
+    "processTitle": "A clear path from first call to handover.",
+    "process": [
+      {
+        "title": "Consultation",
+        "text": "Call or message us. We listen to what you want to achieve and arrange a visit."
+      },
+      {
+        "title": "Understanding requirements",
+        "text": "We survey the space, take measurements and discuss materials, style and budget."
+      },
+      {
+        "title": "Planning & quotation",
+        "text": "You receive a clear, itemised quotation with scope and timeline."
+      },
+      {
+        "title": "Execution & installation",
+        "text": "Our teams carry out the work in the right sequence, keeping you updated."
+      },
+      {
+        "title": "Final inspection",
+        "text": "We walk through every detail with you and complete any touch-ups."
+      },
+      {
+        "title": "Project handover",
+        "text": "Your finished space is cleaned and handed over, with care advice."
+      }
+    ],
+    "sectorsEyebrow": "Who we serve",
+    "residentialTitle": "Residential Solutions",
+    "residentialText": "Ceilings for the places you live, from a single majlis to a complete villa.",
+    "residential": [
+      "Villas",
+      "Apartments",
+      "Majlis",
+      "Living rooms",
+      "Bedrooms",
+      "Kitchens"
+    ],
+    "commercialTitle": "Commercial Solutions",
+    "commercialText": "Durable, beautiful ceilings that work hard for your business and your customers.",
+    "commercial": [
+      "Offices",
+      "Retail & malls",
+      "Restaurants & cafés",
+      "Hotels & lobbies",
+      "Clinics",
+      "Showrooms"
+    ],
+    "testimonialsEyebrow": "Client words",
+    "testimonialsTitle": "What our clients say",
+    "ctaTitle": "Let's Design Your Ceiling.",
+    "ctaText": "Send us a photo of your room. We will suggest a ceiling, price it clearly and build it beautifully.",
+    "stylesEyebrow": "Ceiling style library",
+    "stylesTitle": "Find the ceiling that fits your room.",
+    "stylesText": "From quiet, layered gypsum to carved geometric domes, every style below is something we design and build. Tap a style to see the service behind it.",
+    "bestFor": "Best for",
+    "craftEyebrow": "The craft",
+    "craftTitle": "What goes into a ceiling that lasts.",
+    "craftText": "A beautiful ceiling is mostly made of things you never see. These are the details we refuse to skip.",
+    "craft": [
+      {
+        "title": "Level framing",
+        "text": "Galvanised channels set with a laser, hung at the right centres and tied back to the slab."
+      },
+      {
+        "title": "Taped, staged joints",
+        "text": "Every joint taped and filled in coats, with movement joints on long runs to stop cracks."
+      },
+      {
+        "title": "Light designed in",
+        "text": "Coves, profiles and spot positions formed during framing — not cut in afterwards."
+      },
+      {
+        "title": "Access kept",
+        "text": "Flush hatches for AC units, valves and LED drivers, placed where they can be reached."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "Our services",
+    "title": "Everything overhead, in one team.",
+    "text": "Four specialist ceiling disciplines for homes and businesses across Riyadh. Each works to the same standard, and all of them can work together on one project.",
+    "count": "{count} services",
+    "overview": "Overview",
+    "included": "What's included",
+    "benefits": "Why it matters",
+    "process": "How we deliver",
+    "gallery": "Gallery",
+    "beforeAfter": "Before & after",
+    "before": "Before",
+    "after": "After",
+    "faq": "Frequently asked questions",
+    "related": "Related services",
+    "ctaTitle": "Planning {service}?",
+    "ctaText": "Send us a few details and photos on WhatsApp, or request a quotation and we will arrange a site visit.",
+    "galleryNote": "Photography is illustrative of the service.",
+    "applicationsEyebrow": "Where it works",
+    "applicationsTitle": "Spaces we design these ceilings for",
+    "guideEyebrow": "Ceiling material guide",
+    "guideTitle": "Which ceiling material is right for you?",
+    "guideText": "A quick, honest comparison to start the conversation. We will confirm the right product for your room on site.",
+    "gMaterial": "Material",
+    "gLook": "Look",
+    "gMoisture": "Moisture",
+    "gAcoustics": "Acoustics",
+    "gAccess": "Access above",
+    "gBestFor": "Best for",
+    "gScale": "More gold dots = stronger performance.",
+    "gNote": "Ratings are general guidance; real performance depends on the specific product and installation."
+  },
+  "projects": {
+    "eyebrow": "Portfolio",
+    "title": "Projects & inspiration",
+    "text": "Browse by category. Select any project to see its scope, services and gallery.",
+    "all": "All projects",
+    "scope": "Scope",
+    "services": "Services",
+    "empty": "No projects in this category yet.",
+    "close": "Close",
+    "prev": "Previous image",
+    "next": "Next image",
+    "enquire": "Ask about a similar project"
+  },
+  "about": {
+    "eyebrow": "About us",
+    "title": "Ceilings built with care, for the way you live and work.",
+    "intro": "Al Markaz Madinah is a Riyadh-based ceiling specialist. We design and build gypsum and decorative ceilings, wood, stretch and feature ceilings, ceiling lighting, and suspended and acoustic ceilings — so our clients can complete the surface that defines every room with one dependable team.",
+    "missionTitle": "Our mission",
+    "mission": "To deliver interior and construction work that is well planned, properly executed and finished to a standard our clients are proud to live and work in.",
+    "visionTitle": "Our vision",
+    "vision": "To be Riyadh's most trusted name for ceilings — known for beautiful design, precise workmanship and clear communication.",
+    "qualityTitle": "Our approach to quality",
+    "quality": [
+      "Preparation first: level framing, sound bases and correct fixings before any finish.",
+      "Light designed in: coves, profiles and fixture points planned with the ceiling, not after it.",
+      "Suitable materials: honest advice on what performs well in Riyadh's climate and each room's use.",
+      "Checked before handover: every ceiling inspected under light, tested and touched up."
+    ],
+    "commitmentTitle": "Our commitment to customers",
+    "commitment": "Clear itemised quotations, respect for your property, tidy work areas and easy contact by phone or WhatsApp throughout your project.",
+    "expertiseTitle": "Residential & commercial expertise",
+    "expertise": "We work in apartments, villas and majlis, and in offices, shops, restaurants and hotels. The scale changes; the standard does not.",
+    "capabilitiesTitle": "Service capabilities",
+    "whyContactTitle": "Why contact us",
+    "whyContact": [
+      "Dedicated ceiling specialists",
+      "Drawings and samples before work starts",
+      "Bilingual communication in Arabic and English",
+      "Residential and commercial projects across Riyadh"
+    ],
+    "placeholderNote": "Company history, team and credentials will be added here once provided."
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let's talk about your space.",
+    "text": "Call, WhatsApp or send the form. Tell us what you need and we will get back to you.",
+    "phone": "Phone",
+    "whatsapp": "WhatsApp",
+    "location": "Location",
+    "email": "Email",
+    "hours": "Working hours",
+    "toBeConfirmed": "To be confirmed",
+    "formTitle": "Request a quotation",
+    "mapTitle": "Find us in Riyadh",
+    "mapNote": "Map shows Riyadh. The exact business location will be added once confirmed.",
+    "whatsappTitle": "Prefer WhatsApp?",
+    "whatsappText": "Send photos of your space and a short description — it is the fastest way to get started."
+  },
+  "form": {
+    "name": "Full name",
+    "phone": "Phone number",
+    "email": "Email (optional)",
+    "service": "Service required",
+    "servicePlaceholder": "Select a service",
+    "otherService": "Multiple / not sure yet",
+    "description": "Project description",
+    "descriptionPlaceholder": "Tell us about the space, size, location in Riyadh and what you would like done.",
+    "method": "Preferred contact method",
+    "methodPhone": "Phone call",
+    "methodWhatsapp": "WhatsApp",
+    "methodEmail": "Email",
+    "submit": "Send request",
+    "sending": "Sending…",
+    "successTitle": "Thank you — your request is ready.",
+    "success": "We received your details and will contact you soon.",
+    "successWhatsapp": "WhatsApp has opened with your request pre-written. Press send in WhatsApp to deliver it to us.",
+    "errorTitle": "Something went wrong.",
+    "error": "We could not send your request. Please call or WhatsApp us directly.",
+    "privacy": "We only use your details to respond to your enquiry.",
+    "required": "Required",
+    "v_name": "Please enter your name.",
+    "v_phone": "Please enter a valid phone number.",
+    "v_email": "Please enter a valid email address.",
+    "v_service": "Please choose a service.",
+    "v_description": "Please describe your project (at least 10 characters).",
+    "waIntro": "New quotation request",
+    "again": "Send another request"
+  },
+  "faq": {
+    "title": "Common questions",
+    "items": [
+      {
+        "q": "Which ceiling is right for my room?",
+        "a": "It depends on how the room is used, its height and the look you want. Gypsum suits most homes; suspended tiles suit offices; timber and stretch ceilings make a statement. Send us a photo and we will suggest options."
+      },
+      {
+        "q": "Do you work on both homes and businesses?",
+        "a": "Yes. We handle residential projects such as apartments, villas and majlis, and commercial projects such as offices, shops, restaurants and hotels."
+      },
+      {
+        "q": "How do I get a quotation?",
+        "a": "Call or WhatsApp us, or send the contact form. We will discuss your needs, arrange a site visit and send an itemised quotation, with drawings for design-led ceilings."
+      },
+      {
+        "q": "Can you work around furniture or a lived-in home?",
+        "a": "Yes. We protect floors and furniture, contain dust and can phase work room by room. Stretch ceilings are a near dust-free option for occupied homes."
+      },
+      {
+        "q": "Which areas do you serve?",
+        "a": "We are based in Riyadh. Contact us with your neighbourhood and we will confirm availability."
+      }
+    ]
+  },
+  "footer": {
+    "intro": "Ceiling specialists for homes and businesses in Riyadh — gypsum, decorative, timber, stretch, acoustic and lit ceilings.",
+    "servicesTitle": "Services",
+    "companyTitle": "Company",
+    "contactTitle": "Contact",
+    "followTitle": "Follow us",
+    "socialSoon": "Social profiles coming soon",
+    "rights": "All rights reserved.",
+    "languages": "Languages",
+    "imageCredit": "Photography: Unsplash (illustrative)."
+  },
+  "a11y": {
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "playVideo": "Play video",
+    "closeVideo": "Close video",
+    "dragCompare": "Drag to compare before and after",
+    "openImage": "Open image",
+    "closeLightbox": "Close gallery"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The page you are looking for has moved or does not exist.",
+    "back": "Back to home"
+  }
+}
