@@ -52,9 +52,9 @@ scripts/fetch-images.mjs    ← downloads any stock photos in scripts/images.map
 ## Replacing placeholder images with real project photos
 
 1. Export photos as WebP or JPEG, about 1600–1920 px wide.
-2. **Simplest:** overwrite a file in `public/images/` keeping the same name (e.g. `ceilings-hero.webp`), then update its alt text in `src/content/images.ts`.
-3. **New image:** add the file, add a key with English + Arabic alt text to `alt` in `src/content/images.ts`, and add its `w`/`h` to `src/content/image-meta.json`.
-4. **Real project:** add an entry to `src/content/projects.ts` with `sample: false`, its categories, services and image keys. Remove the sample entries when you have enough real ones. The "Sample" badges and notices disappear for real entries.
+2. **Simplest:** overwrite a file in `public/images/` keeping the same name (e.g. `ceilings-hero.webp`), then update its alt text in `src/content/images.ts` and add or raise `v` for that image in `src/content/image-meta.json` so browsers load the new file.
+3. **New image:** add the file, add a key with English + Arabic alt text to `alt` in `src/content/images.ts`, and add its `w`/`h`/`license`/`source` to `src/content/image-meta.json`.
+4. **Real project:** add an entry to `src/content/projects.ts` with `sample: false`, its categories, services and image keys. Remove the sample entries when you have enough real ones. The "Inspiration" badges and notices disappear for real entries.
 5. Before/after sliders (`beforeAfter` in `services.ts`) currently show an *illustrative* pair. Replace with a genuine before and after of the same room.
 
 ## Adding or editing a service
@@ -63,7 +63,7 @@ Copy one object in `src/content/services.ts`, give it a new `slug`, write both l
 
 ## Notes
 
-- Photography is royalty-free Unsplash stock that illustrates each service. It is not the company's own work, and the portfolio is labelled as demonstration content.
+- Photography is free-to-use stock (Unsplash License or CC0 / public domain; licence and source per image in `src/content/image-meta.json`) that illustrates each service. It is not the company's own work, and the portfolio is labelled as demonstration content.
 - No testimonials, ratings, certifications, years of experience, addresses or emails were invented. The UI hides those fields or marks them "to be confirmed".
 - GSAP was not added. Framer Motion covers the scroll, parallax, reveal and layout animations with one library, which keeps the JavaScript lighter. All motion respects `prefers-reduced-motion`.
 - The hero supports a background video (`video` prop in `HeroSection`), and `business.showreelUrl` enables a video modal. Both stay off until you supply licensed footage.

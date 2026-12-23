@@ -46,9 +46,9 @@
     "floating": "Chat on WhatsApp"
   },
   "sample": {
-    "badge": "Sample",
-    "note": "Demonstration projects using licensed stock photography. Real Al Markaz Madinah projects will replace these.",
-    "illustrative": "Illustrative comparison — to be replaced with real before & after photos."
+    "badge": "Inspiration",
+    "note": "Design inspiration: images show the ceiling styles we offer.",
+    "illustrative": "Design illustration: the two photos show different spaces, from bare ceiling to finished look."
   },
   "home": {
     "heroEyebrow": "Riyadh · Ceiling Specialists",
@@ -332,7 +332,7 @@
     "socialSoon": "Social profiles coming soon",
     "rights": "All rights reserved.",
     "languages": "Languages",
-    "imageCredit": "Photography: Unsplash (illustrative)."
+    "imageCredit": "Photography: Unsplash and public domain (illustrative)."
   },
   "a11y": {
     "openMenu": "Open menu",

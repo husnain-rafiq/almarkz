@@ -39,7 +39,7 @@ export const projectCategories: { id: ProjectCategory; label: L }[] = [
   { id: 'commercial', label: { en: 'Commercial', ar: 'تجاري' } },
 ];
 
-const R: L = { en: 'Riyadh (sample)', ar: 'الرياض (نموذج)' };
+const R: L = { en: 'Riyadh', ar: 'الرياض' };
 
 export const projects: Project[] = [
   {

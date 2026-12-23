@@ -1,10 +1,8 @@
 home-hero 1621293954908-907159247fc8 1920
-home-living 1600607687939-ce8a6c25118c
 home-villa-night 1600585154340-be6161a56a0c
 home-villa-pool 1613490493576-7fde63acd811
 home-living-wide 1503174971373-b1f69850bded 1600
 about-hero 1600566753086-00f18fb6b3ea 1920
-about-plans 1503387762-592deb58ef4e
 about-site 1504307651254-35680f356dfd
 about-team 1541888946425-d81bb19240f5
 commercial-office 1497366811353-6870744d04b2
@@ -13,7 +11,6 @@ residential-villa 1613977257363-707ba9348227
 contact-hero 1600210491892-03d54c0aaf87 1600
 ceilings-hero 1616594039964-ae9021a400a0 1920
 ceilings-chandelier-dining 1617806118233-18e1de247200
-ceilings-chandelier-bedroom 1617098900591-3f90928e8c54
 ceilings-slats 1497366216548-37526070297c
 ceilings-exposed 1600508774634-4e11d34730e2
 ceilings-pendant 1604578762246-41134e37f9cc
@@ -23,25 +20,18 @@ ceilings-hotel 1631049307264-da0ec9d70304
 project-06 1600585153490-76fb20a32601
 # ── Ceiling library (added) ──
 ceil-lobby-cove 1758193783649-13371d7fb8dd 1920
-ceil-islamic-cove 1761639935129-4e2ebf652a4c 1920
-ceil-linear-metal 1762801156780-dec274643407 1920
 ceil-recessed-warm 1763718476503-8d0b81eb1746 1920
 ceil-wood-living 1675325152993-b3a5fa7f0356 1920
-ceil-dome-geometric 1761639935461-cfdb86334db1
-ceil-dome-calligraphy 1761639935345-1fa646ee2703
 ceil-mudejar-wood 1764217551686-e0cb0a9a0d37
 ceil-dome-chandelier 1558542912-ed85d383741f
 ceil-coffered-plaster 1568989247455-145c52d1280d
 ceil-coffered-lobby 1742844552048-410dfdf7b3c7
 ceil-coffered-octagon 1679308315803-690da39d8393
 ceil-rosette 1779216276792-b18400752308
-ceil-calligraphy 1690399198622-0e9cb570a642
 ceil-lobby-slats 1758448756084-c44d73014c07
 ceil-skylight-spots 1749571598439-d307cce8e870
 ceil-led-pendant 1765425636325-97dbd40b450e
 ceil-crystal-chandelier 1769018508631-fe4ebf3fba3a
-ceil-auditorium 1560439514-07abbb294a86
-ceil-sculpted 1533828736-a5408c5fe1f4
 ceil-baffles 1565116028236-e46b5ec63381
 ceil-atrium-grid 1769008302212-816b6a07e10c
 ceil-acoustic-corridor 1649766964924-1d257ddf0742
@@ -54,3 +44,4 @@ ceil-wood-beams 1795180138375-5f25eef9dd37
 ceil-ribs 1484562794569-bb5754cf5a3b
 ceil-pendants-glass 1766802033683-77fc32c2b6a5
 ceil-white-beams 1550932372-3080d57e4e74
+# about-plans is a cropped copy (a company logo was removed), so it is not listed here for re-download.
