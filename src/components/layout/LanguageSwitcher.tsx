@@ -1,6 +1,7 @@
 'use client';
 import { useLocale, useTranslations } from 'next-intl';
 import { Link, usePathname } from '@/i18n/navigation';
+import { LOCALE_STORAGE_KEY } from '@/i18n/routing';
 import { cn } from '@/lib/utils';
 
 /** EN | العربية — keeps the visitor on the equivalent page and remembers the choice. */
@@ -8,7 +9,7 @@ export function LanguageSwitcher({ className, dark }: { className?: string; dark
   const locale = useLocale();
   const pathname = usePathname();
   const t = useTranslations('nav');
-  const remember = (l: string) => { try { localStorage.setItem('amm-locale', l); } catch {} };
+  const remember = (l: string) => { try { localStorage.setItem(LOCALE_STORAGE_KEY, l); } catch {} };
   const item = (l: 'en' | 'ar', label: string) => (
     <Link
       href={pathname}

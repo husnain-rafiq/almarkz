@@ -1,5 +1,5 @@
 import { business } from '@/config/business';
-import { routing } from '@/i18n/routing';
+import { LOCALE_STORAGE_KEY, routing } from '@/i18n/routing';
 
 /**
  * "/" — sends visitors to their remembered language (localStorage), otherwise
@@ -8,7 +8,7 @@ import { routing } from '@/i18n/routing';
  */
 export const metadata = { title: business.name.ar, robots: { index: false } };
 
-const script = `(function(){var l='${routing.defaultLocale}';try{var s=localStorage.getItem('amm-locale');if(s==='ar'||s==='en'){l=s}}catch(e){}location.replace('/'+l+'/')})();`;
+const script = `(function(){var l='${routing.defaultLocale}';try{var s=localStorage.getItem('${LOCALE_STORAGE_KEY}');if(s==='ar'||s==='en'){l=s}}catch(e){}location.replace('/'+l+'/')})();`;
 
 export default function RootRedirect() {
   return (
