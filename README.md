@@ -7,7 +7,7 @@ Next.js 15 (App Router) · React 19 · TypeScript · Tailwind CSS · Framer Moti
 
 ```bash
 npm install
-npm run dev            # http://localhost:3000  → redirects to /en
+npm run dev            # http://localhost:3000  → redirects to /ar (default language)
 ```
 
 Builds:
@@ -28,7 +28,7 @@ Copy `.env.example` to `.env.local` and set:
 ## Pages (each in `/en` and `/ar`)
 
 `/` · `/about` · `/services` · `/services/{ceilings, specialty-ceilings, ceiling-lighting, suspended-ceilings}` · `/projects` · `/contact`
-plus `/sitemap.xml`, `/robots.txt`. Visiting `/` sends visitors to their remembered language (or Arabic for Arabic-language browsers).
+plus `/sitemap.xml`, `/robots.txt`. Visiting `/` sends visitors to their remembered language, or Arabic (the default, set in `src/i18n/routing.ts`) on a first visit.
 
 ## Where things live
 

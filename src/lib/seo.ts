@@ -9,7 +9,7 @@ export function pageMetadata({ locale, path, title, description, image }: {
   const url = `${business.siteUrl}/${locale}${path}`;
   const languages: Record<string, string> = {};
   for (const l of routing.locales) languages[l === 'ar' ? 'ar-SA' : 'en-SA'] = `${business.siteUrl}/${l}${path}`;
-  languages['x-default'] = `${business.siteUrl}/en${path}`;
+  languages['x-default'] = `${business.siteUrl}/${routing.defaultLocale}${path}`;
   const ogImage = `${business.siteUrl}${image ?? '/images/home-hero.webp'}`;
   const siteName = locale === 'ar' ? business.name.ar : business.name.en;
   return {
